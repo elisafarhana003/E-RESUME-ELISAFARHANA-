@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home – Elisa Farhana</title>
+
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;600&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body { 
+    font-family:'Inter',sans-serif; 
+    background:#F2E9E4; 
+    color:#4A3F3E; 
+    margin:0; 
+    line-height:1.6; 
+    padding-top:80px; /* offset for fixed header */
+}
+h1,h2,h3 { font-family:'Lora',serif; color:#4A3F3E; }
+
+/* Centered Header */
+header {
+    background:#7D6B6A; 
+    padding:18px 35px; 
+    display:flex; 
+    align-items:center; 
+    justify-content:center;
+    box-shadow:0 3px 10px rgba(0,0,0,0.15); 
+    position:fixed; 
+    top:0; 
+    left:0; 
+    width:100%; 
+    z-index:1000;
+    flex-wrap:wrap;
+}
+.logo { 
+    font-family:'Lora',serif; 
+    font-weight:600; 
+    font-size:26px; 
+    color:#FFFFFF; 
+    margin-right:40px;
+}
+nav {
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+nav a {
+    margin:0 12px; 
+    color:#FFFFFF; 
+    font-weight:400; 
+    font-size:15px; 
+    text-decoration:none; 
+    transition:0.3s;
+}
+nav a:hover, nav a.active { 
+    color:#D8C1B4; 
+    font-weight:600; 
+}
+
+/* Dropdown */
+nav .dropdown { position:relative; display:inline-block; }
+nav .dropdown-toggle::after { margin-left:6px; content:"▼"; font-size:0.6em; }
+nav .dropdown-menu {
+    display:none;
+    position:absolute;
+    top:100%;
+    left:0;
+    background:#D8C1B4;
+    border-radius:12px;
+    padding:10px 0;
+    min-width:180px;
+    box-shadow:0 6px 20px rgba(125,107,106,0.2);
+    z-index:1000;
+}
+nav .dropdown:hover .dropdown-menu { display:block; }
+nav .dropdown-menu a {
+    display:block;
+    padding:8px 20px;
+    color:#4A3F3E;
+    font-weight:500;
+    text-decoration:none;
+    transition:0.3s;
+}
+nav .dropdown-menu a:hover {
+    background:#7D6B6A; 
+    color:#FFFFFF; 
+    border-radius:8px;
+}
+
+/* Hero Section */
+.hero { text-align:center; padding:50px 20px; }
+.hero img { width:100%; max-height:330px; object-fit:cover; border-radius:12px; box-shadow:0 8px 25px rgba(74,63,62,0.25); }
+
+/* Uniform Box */
+.uniform-box {
+    background: #D8C1B4;
+    border: 1px solid #7D6B6A;
+    border-radius: 16px;
+    width: 100%;
+    max-width: 800px;
+    padding: 20px 16px;
+    margin: 20px auto;
+    text-align: center;
+    box-shadow: 0 6px 20px rgba(125,107,106,0.25);
+}
+
+/* Clock */
+.clock-time { font-size:32px; font-weight:600; font-family:'Lora', serif; color:#4A3F3E; }
+.clock-date { font-size:16px; margin-top:5px; font-weight:500; color:#4A3F3E; }
+
+/* Info Cards */
+.card-link { text-decoration:none; }
+.info-card, .contact-box { 
+    border-radius:14px; padding:20px; text-align:center; 
+    transition:0.3s; background:#D8C1B4; border:1px solid #7D6B6A; 
+    box-shadow:0 4px 12px rgba(0,0,0,0.08); display:block; 
+}
+.info-card h3, .contact-box h3 { font-size:18px; font-weight:600; color:#4A3F3E; margin-bottom:10px; }
+.info-card p, .contact-box p, .contact-box a { color:#4A3F3E; font-weight:500; }
+.info-card:hover, .contact-box:hover { transform:translateY(-6px); box-shadow:0 10px 25px rgba(125,107,106,0.3); }
+
+/* Footer */
+footer { 
+    margin-top:40px; 
+    padding:25px; 
+    background:#7D6B6A; 
+    color:#FFFFFF; 
+    text-align:center; 
+    border-top-left-radius:20px; 
+    border-top-right-radius:20px; 
+}
+.last-updated{ font-style:italic; color:#D8C1B4; }
+
+/* Responsive */
+@media(max-width:768px){ 
+    header{flex-direction:column;text-align:center;} 
+    nav{margin-top:8px;} 
+    nav a{display:inline-block;margin:5px 10px;} 
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">E - RESUME</div>
+    <nav>
+        <div class="dropdown">
+            <a href="home.html" class="active">Home</a>
+            <div class="dropdown-menu">
+                <a href="#contact-box">Contact Me</a>
+                <a href="resume.pdf" target="_blank">My Resume</a>
+            </div>
+        </div>
+        <div class="dropdown">
+            <a href="about.html">About</a>
+            <div class="dropdown-menu">
+                <a href="about.html#profile">Profile</a>
+                <a href="about.html#experience">Experience</a>
+                <a href="about.html#video">Video</a>
+            </div>
+        </div>
+        <div class="dropdown">
+            <a href="education.html">Education</a>
+            <div class="dropdown-menu">
+                <a href="education.html#degree">Degree</a>
+                <a href="education.html#form6">Form 6</a>
+                <a href="education.html#secondaryschool">Secondary School</a>
+                <a href="education.html#primaryschool">Primary School</a>
+            </div>
+        </div>
+        <a href="skills.html">Skills</a>
+        <div class="dropdown">
+            <a href="achievement.html">Achievement</a>
+            <div class="dropdown-menu">
+                <a href="achievement.html#academic">Academic</a>
+                <a href="achievement.html#cocurricular">Co-Curricular</a>
+                <a href="achievement.html#certificates">Certificates & Awards</a>
+                <a href="achievement.html#leadership">Leadership</a>
+            </div>
+        </div>
+        <div class="dropdown">
+            <a href="contact.html">Contact</a>
+            <div class="dropdown-menu">
+                <a href="#email-card">Email</a>
+                <a href="#contact-form">Send Message</a>
+                <a href="#referees-box">References</a>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<section class="hero">
+    <img src="header.png" alt="Header Image">
+</section>
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-6 col-md-8 mb-4">
+            <div class="uniform-box">
+                <div style="font-size:48px; margin-bottom:10px;">📄</div>
+                <h3>My Resume</h3>
+                <p>Click to view or print</p>
+                <a href="resume.pdf" download 
+                   style="display:inline-block; margin-top:15px; background:#7D6B6A; 
+                   color:#FFFFFF; padding:10px 20px; border-radius:25px; 
+                   font-weight:600; font-size:0.9em; text-decoration:none; transition:0.3s;">
+                    Download Resume
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="row text-center">
+        <div class="col-md-3 mb-4">
+            <a href="aboutme.mp4" class="card-link">
+                <div class="uniform-box info-card">
+                    <h3>Welcome</h3>
+                    <p>I’m Elisa Farhana, a final-year Library Management student from UiTM Merbok.</p>
+                </div>
+            </a>
+        </div>
+        <div class="col-md-3 mb-4">
+            <a href="about.html#profile" class="card-link">
+                <div class="uniform-box info-card">
+                    <h3>About Me</h3>
+                    <p>Bachelor of Information Science (Hons) Library Management.</p>
+                </div>
+            </a>
+        </div>
+        <div class="col-md-3 mb-4">
+            <a href="education.html#degree" class="card-link">
+                <div class="uniform-box info-card">
+                    <h3>Education</h3>
+                    <p>A complete list of my academic journey.</p>
+                </div>
+            </a>
+        </div>
+        <div class="col-md-3 mb-4">
+            <a href="skills.html" class="card-link">
+                <div class="uniform-box info-card">
+                    <h3>Skills</h3>
+                    <p>A showcase of my technical and soft skills.</p>
+                </div>
+            </a>
+        </div>
+    </div>
+
+    <div class="row" id="contact-box">
+        <div class="col">
+            <a href="contact.html" class="card-link">
+                <div class="contact-box">
+                    <h3>Contact Me</h3>
+                    <p>Feel free to reach out for opportunities or inquiries.</p>
+                    <p>Email: <a href="mailto:elisafrhnaa@gmail.com">elisafrhnaa@gmail.com</a></p>
+                    <p>Phone: +60 11-4066 8820</p>
+                </div>
+            </a>
+        </div>
+    </div>
+</div>
+
+<div class="uniform-box clock-box">
+    <div class="clock-time">
+        <span class="hour">00</span>:<span class="minute">00</span>:<span class="second">00</span> <span class="period">AM</span>
+    </div>
+    <div class="clock-date">
+        <span class="day_name"></span>, <span class="day_no"></span> <span class="month"></span>
+    </div>
+</div>
+
+<footer>
+    <p>🌐 Recommended Browser: Latest Chrome, Firefox, or Edge</p>
+    <p class="last-updated">📅 Last Updated: 11 December 2025</p>
+    <p>&copy; 2025 Elisa Farhana — All Rights Reserved.</p>
+</footer>
+
+<script>
+function clock() {
+    var today = new Date();
+    var hour = today.getHours();
+    var minute = today.getMinutes();
+    var second = today.getSeconds();
+    let period = "AM";
+    var day_no = today.getDate();
+    var day_name = today.toLocaleDateString("default", { weekday: "long" });
+    var month = today.toLocaleDateString("default", { month: "long" });
+
+    if (hour < 10) hour = "0" + hour;
+    if (minute < 10) minute = "0" + minute;
+    if (second < 10) second = "0" + second;
+    if (hour > 12) { hour -= 12; period = "PM"; }
+    if (hour == 0) hour = 12;
+
+    document.querySelector('.hour').innerHTML = hour;
+    document.querySelector('.minute').innerHTML = minute;
+    document.querySelector('.second').innerHTML = second;
+    document.querySelector('.period').innerHTML = period;
+    document.querySelector('.day_name').innerHTML = day_name;
+    document.querySelector('.day_no').innerHTML = day_no;
+    document.querySelector('.month').innerHTML = month;
+
+    setTimeout(clock, 1000);
+}
+clock();
+</script>
+
+</body>
+</html>

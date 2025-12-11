@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Education – Elisa Farhana</title>
+
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;600&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body { 
+    font-family:'Inter',sans-serif; 
+    background:#F2E9E4; 
+    color:#4A3F3E; 
+    margin:0; 
+    line-height:1.6; 
+    padding-top:80px; 
+}
+h2,h3 { font-family:'Lora',serif; color:#4A3F3E; }
+
+/* Centered Header */
+header {
+    background:#7D6B6A; 
+    padding:18px 35px; 
+    display:flex; 
+    align-items:center; 
+    justify-content:center;
+    box-shadow:0 3px 10px rgba(0,0,0,0.15); 
+    position:fixed; 
+    top:0; 
+    left:0; 
+    width:100%; 
+    z-index:1000;
+    flex-wrap:wrap;
+}
+.logo { 
+    font-family:'Lora',serif; 
+    font-weight:600; 
+    font-size:26px; 
+    color:#FFFFFF; 
+    margin-right:40px;
+}
+nav {
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+nav a {
+    margin:0 12px; 
+    color:#FFFFFF; 
+    font-weight:400; 
+    font-size:15px; 
+    text-decoration:none; 
+    transition:0.3s;
+}
+nav a:hover, nav a.active { 
+    color:#D8C1B4; 
+    font-weight:600; 
+}
+
+/* Dropdown */
+nav .dropdown { position:relative; display:inline-block; }
+nav .dropdown-toggle::after { margin-left:6px; content:"▼"; font-size:0.6em; }
+nav .dropdown-menu {
+    display:none;
+    position:absolute;
+    top:100%;
+    left:0;
+    background:#D8C1B4;
+    border-radius:12px;
+    padding:10px 0;
+    min-width:180px;
+    box-shadow:0 6px 20px rgba(125,107,106,0.2);
+    z-index:1000;
+}
+nav .dropdown:hover .dropdown-menu { display:block; }
+nav .dropdown-menu a {
+    display:block;
+    padding:8px 20px;
+    color:#4A3F3E;
+    font-weight:500;
+    text-decoration:none;
+    transition:0.3s;
+}
+nav .dropdown-menu a:hover {
+    background:#7D6B6A; 
+    color:#FFFFFF; 
+    border-radius:8px;
+}
+
+/* Education Cards */
+.education-wrapper { max-width:900px; margin:0 auto; padding:20px; text-align:center; }
+.education-wrapper h2 { margin-bottom:50px; } 
+.education-card {
+    background:#D8C1B4; 
+    border-radius:16px; 
+    margin-bottom:40px; 
+    box-shadow:0 6px 20px rgba(125,107,106,0.2); 
+    transition:0.3s; 
+    text-align:center;
+    padding:30px 20px;
+    width: 80%;          
+    margin-left: auto; 
+    margin-right: auto; 
+}
+.education-card:hover { transform:translateY(-6px); box-shadow:0 12px 25px rgba(125,107,106,0.3); }
+
+.card-logo { 
+    width:220px;       
+    height:220px; 
+    object-fit:contain; 
+    margin:0 auto 25px; 
+    display:block; 
+}
+
+.card-content { text-align:center; }
+.card-header { font-weight:600; font-size:1.2em; margin-bottom:5px; }
+.card-period { font-size:0.95em; margin-bottom:8px; }
+.card-details { font-size:0.9em; color:#4A3F3E; }
+
+/* Footer */
+footer { 
+    margin-top:40px; 
+    padding:25px; 
+    background:#7D6B6A; 
+    color:#FFFFFF; 
+    text-align:center; 
+    border-top-left-radius:20px; 
+    border-top-right-radius:20px; 
+}
+.last-updated { font-style:italic; color:#D8C1B4; }
+
+/* Responsive */
+@media(max-width:768px){ 
+    header{flex-direction:column;text-align:center;} 
+    nav{margin-top:8px;} 
+    nav a{display:inline-block;margin:5px 10px;} 
+    .education-card{ width:95%; }
+    .card-logo{ width:180px; height:180px; }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">E - RESUME</div>
+    <nav>
+        <div class="dropdown">
+            <a href="home.html" class="active">Home</a>
+            <div class="dropdown-menu">
+                <a href="#contact-box">Contact Me</a>
+                <a href="resume.pdf" target="_blank">My Resume</a>
+            </div>
+        </div>
+        <div class="dropdown">
+            <a href="about.html">About</a>
+            <div class="dropdown-menu">
+                <a href="about.html#profile">Profile</a>
+                <a href="about.html#experience">Experience</a>
+                <a href="about.html#video">Video</a>
+            </div>
+        </div>
+        <div class="dropdown">
+            <a href="education.html">Education</a>
+            <div class="dropdown-menu">
+                <a href="education.html#degree">Degree</a>
+                <a href="education.html#form6">Form 6</a>
+                <a href="education.html#secondaryschool">Secondary School</a>
+                <a href="education.html#primaryschool">Primary School</a>
+            </div>
+        </div>
+        <a href="skills.html">Skills</a>
+        <div class="dropdown">
+            <a href="achievement.html">Achievement</a>
+            <div class="dropdown-menu">
+                <a href="achievement.html#academic">Academic</a>
+                <a href="achievement.html#cocurricular">Co-Curricular</a>
+                <a href="achievement.html#certificates">Certificates & Awards</a>
+                <a href="achievement.html#leadership">Leadership</a>
+            </div>
+        </div>
+        <div class="dropdown">
+            <a href="contact.html">Contact</a>
+            <div class="dropdown-menu">
+                <a href="#email-card">Email</a>
+                <a href="#contact-form">Send Message</a>
+                <a href="#referees-box">References</a>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<div class="education-wrapper">
+    <h2>📚 My Educational Journey</h2>
+
+    <!-- Degree -->
+    <a href="https://kedah.uitm.edu.my/" target="_blank" class="card-link">
+    <div class="education-card" id="degree">
+        <img src="uitm_logo.png" alt="UiTM Logo" class="card-logo">
+        <div class="card-header">Bachelor of Information Science (Hons) Library Management</div>
+        <div class="card-period">2023 - 2026 | UiTM Kedah</div>
+        <div class="card-details">Current Status: Semester 5 student</div>
+    </div>
+    </a>
+
+    <!-- Form 6 -->
+    <a href="https://www.facebook.com/share/1DK3nmHDGE/?mibextid=wwXIfr" target="_blank" class="card-link">
+    <div class="education-card" id="form6">
+        <img src="smksa_logo.jfif" alt="SMKSA logo" class="card-logo">
+        <div class="card-header">Sekolah Menengah Kebangsaan Seri Aman (Form 6)</div>
+        <div class="card-period">2021 - 2023 | Arts & Humanities Stream</div>
+        <div class="card-details">CGPA: 3.0 and above</div>
+    </div>
+    </a>
+
+    <!-- Secondary School -->
+    <a href="https://www.facebook.com/share/1BBvNjrvtW/?mibextid=wwXIfr" target="_blank" class="card-link">
+    <div class="education-card" id="secondaryschool">
+        <img src="smkk_logo.jfif" alt="SMKK logo" class="card-logo">
+        <div class="card-header">Sekolah Menengah Kebangsaan Kamil</div>
+        <div class="card-period">2016 - 2020 | Sains Kemanusiaan</div>
+        <div class="card-details">
+            SPM (2020) <br>
+            PT3 (2018)
+        </div>
+    </div>
+    </a>
+
+    <!-- Primary School -->
+    <a href="https://www.facebook.com/share/1Ag4TuukkW/?mibextid=wwXIfr" target="_blank" class="card-link">
+    <div class="education-card" id="primaryschool">
+        <img src="skp_logo.jfif" alt="SKP Logo" class="card-logo">
+        <div class="card-header">Sekolah Kebangsaan Panggong</div>
+        <div class="card-period">2009 - 2015 </div>
+        <div class="card-details">
+            UPSR (2015) <br>
+            UPKK (2014)
+        </div>
+    </div>
+    </a>
+</div>
+
+<footer>
+    <p>🌐 Recommended Browser: Chrome, Firefox, Edge</p>
+    <p>🖥️ Best Resolution: 1280 × 720 or higher</p>
+    <p class="last-updated">📅 Last Updated: 11 December 2025</p>
+    <p>&copy; 2025 Elisa Farhana — All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
